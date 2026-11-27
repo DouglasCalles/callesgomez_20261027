@@ -9,7 +9,7 @@ class Zona extends Model
     //
     protected $connection = 'mysql';
     protected $table = 'zona';
-    protected $primary_key = 'id_zona';
+    protected $primaryKey = 'id_zona';
     public $incrementing = true;
     public $timestamps = false;
 }

@@ -10,6 +10,9 @@ Route::get('/user', function (Request $request) {
 })->middleware('auth:sanctum');
 
 Route::get('/zonas', [ZonaController::class, 'obtenerZonas']);
+Route::get('/zona/{idzona}', [ZonaController::class, 'obtenerZona']);
+Route::get('/zonaspais/{idpais}', [ZonaController::class, 'obtenerZonaPais']);
+Route::post('/nuevazona', [ZonaController::class, 'crearZona']);
 
 Route::post('/register', [AuthController::class, 'register']);
 Route::post('/login', [AuthController::class, 'login']);
